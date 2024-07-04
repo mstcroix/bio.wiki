@@ -1,1 +1,1 @@
-@[git @mstcroix](marco.santacruz@findis.com.mx)
+git [@mstcroix](marco.santacruz@findis.com.mx)
